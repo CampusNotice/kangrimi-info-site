@@ -9,18 +9,18 @@ export default function ChangelogPage() {
       <h1 className="text-2xl font-bold text-gray-900 mb-2">새로운 내용</h1>
       <p className="text-gray-500 mb-10">강림이의 업데이트 내역입니다.</p>
 
-      <div className="space-y-8">
+      <div className="space-y-8 stagger">
         {releases.map((release) => (
           <div
             key={release.version}
-            className="bg-white rounded-xl border border-gray-200 px-6 py-6"
+            className="bg-white rounded-2xl px-6 py-6 shadow-neu"
           >
             <div className="flex items-baseline gap-3 mb-4">
               <span className="text-lg font-bold text-gray-900">
                 v{release.version}
               </span>
               {"build" in release && (
-                <span className="text-xs text-gray-400 bg-gray-100 rounded px-1.5 py-0.5">
+                <span className="text-xs text-gray-400 rounded-md px-1.5 py-0.5 shadow-neu-inset">
                   {release.build}
                 </span>
               )}

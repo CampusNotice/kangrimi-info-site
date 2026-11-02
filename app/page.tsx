@@ -12,12 +12,12 @@ export default function Home() {
     <div>
       <h1 className="text-2xl font-bold text-gray-900 mb-2">강림이</h1>
       <p className="text-gray-500 mb-10">캠퍼스 공지를 한눈에 확인하는 앱</p>
-      <div className="grid gap-4">
+      <div className="grid gap-5 stagger">
         {links.map(({ href, label, desc }) => (
           <Link
             key={href}
             href={href}
-            className="block bg-white rounded-xl border border-gray-200 px-6 py-5 hover:border-knu hover:shadow-sm transition-all"
+            className="block bg-white rounded-2xl px-6 py-5 shadow-neu hover:-translate-y-0.5 active:translate-y-0 active:shadow-neu-inset transition-all duration-200"
           >
             <div className="font-semibold text-gray-900 mb-1">{label}</div>
             <div className="text-sm text-gray-500">{desc}</div>

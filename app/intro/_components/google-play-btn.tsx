@@ -6,7 +6,7 @@ export default function GooglePlayButton() {
         href="https://play.google.com/store/apps/details?id=com.campusnotice.fe"
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-3 bg-white text-[#006DB8] px-5 py-3 rounded-2xl border border-[#006DB8] hover:bg-blue-50 active:scale-95 transition-all duration-150 shadow-sm"
+        className="flex w-full h-16 items-center justify-center gap-2.5 bg-white text-knu px-3 rounded-2xl shadow-neu-sm hover:-translate-y-0.5 hover:shadow-neu active:translate-y-0 active:shadow-neu-inset transition-all duration-200"
       >
         <svg
           className="w-7 h-7 flex-shrink-0"
