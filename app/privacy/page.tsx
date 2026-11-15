@@ -7,7 +7,7 @@ export default function PrivacyPage() {
     <article className="prose-custom">
       <h1>개인정보 처리방침</h1>
       <p className="text-sm text-gray-400 mb-8">
-        공고일: 2026년 2월 1일 &nbsp;·&nbsp; 시행일: 2026년 3월 1일
+        공고일: 2026년 11월 15일 &nbsp;·&nbsp; 시행일: 2026년 11월 22일
       </p>
 
       <p>
@@ -34,23 +34,16 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>알림 구독 카테고리</strong>: 이용자가 선택한 공지 카테고리
-          정보 (예: 학사, 장학, 취창업 등)
+          정보 (예: 학사, 장학, 취창업, 학과 등)
         </li>
-      </ul>
-
-      <p>
-        <strong>(2) 공지 스크랩 정보 (선택)</strong>
-      </p>
-      <ul>
         <li>
-          <strong>스크랩한 공지 목록</strong>: 이용자가 저장한 공지사항 ID 및
-          저장 일시
+          <strong>알림 발송 이력</strong>: 중복 발송 방지를 위해 기록하는 발송
+          공지 및 발송 일시
         </li>
-        <li>기기 ID 기반 익명 식별값 (개인 식별 불가)</li>
       </ul>
 
       <p>
-        <strong>(3) 피드백 정보 (선택)</strong>
+        <strong>(2) 피드백 정보 (선택)</strong>
       </p>
       <ul>
         <li>
@@ -59,14 +52,17 @@ export default function PrivacyPage() {
         </li>
         <li>제출 일시</li>
       </ul>
+      <p>
+        ※ 피드백은 기기나 연락처와 연결되지 않습니다. 피드백 내용에 이름,
+        연락처 등 개인정보를 적지 않도록 주의해 주세요.
+      </p>
 
       <p>
-        <strong>(4) 자동 수집 정보 (서비스 운영/보안 목적)</strong>
+        <strong>(3) 자동 수집 정보 (서비스 운영/보안 목적)</strong>
       </p>
       <ul>
-        <li>접속 로그, IP 주소</li>
+        <li>접속 로그 (IP 주소, 접속 일시, 요청 경로)</li>
         <li>오류 기록 (비정상 이용 방지 및 장애 대응 목적)</li>
-        <li>기기 정보 (운영체제 종류, 앱 버전 등 최소한의 기술 정보)</li>
       </ul>
 
       <h3>1-2. 기기에만 저장되는 정보 (서버 전송 없음)</h3>
@@ -78,15 +74,46 @@ export default function PrivacyPage() {
         <li>북마크한 공지 목록</li>
         <li>읽은 공지 표시 기록</li>
         <li>최근 검색어 목록</li>
+        <li>다크 모드 등 앱 설정</li>
       </ul>
       <p>※ 기기 저장 정보는 앱 삭제 시 모두 자동 삭제됩니다.</p>
 
       <h3>1-3. 수집하지 않는 정보</h3>
       <p>
         서비스는 원칙적으로{" "}
-        <strong>이름, 이메일, 학번, 전화번호, 주민등록번호</strong> 등 이용자를
-        직접 식별할 수 있는 정보 및 민감정보는{" "}
+        <strong>이름, 이메일, 학번, 전화번호, 주민등록번호, 위치정보</strong>{" "}
+        등 이용자를 직접 식별할 수 있는 정보 및 민감정보는{" "}
         <strong>수집하지 않습니다</strong>.
+      </p>
+
+      <h3>1-4. 앱 접근 권한</h3>
+      <p>서비스는 기능 제공을 위해 아래 접근 권한을 요청합니다.</p>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>권한</th>
+              <th>구분</th>
+              <th>이용 목적</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>알림</td>
+              <td>선택</td>
+              <td>새 공지 푸시 알림 수신</td>
+            </tr>
+            <tr>
+              <td>사진(갤러리 저장)</td>
+              <td>선택</td>
+              <td>공지 이미지를 기기 갤러리에 저장 (저장할 때만 요청)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        ※ 선택 권한은 허용하지 않아도 해당 기능을 제외한 서비스를 이용할 수
+        있으며, 기기 설정에서 언제든지 변경할 수 있습니다.
       </p>
 
       <h2>2. 개인정보 수집 방법</h2>
@@ -94,9 +121,6 @@ export default function PrivacyPage() {
         <li>
           이용자가 앱에서 <strong>푸시 알림 허용</strong> 및 알림 카테고리를
           선택하는 과정에서 수집
-        </li>
-        <li>
-          이용자가 공지를 <strong>스크랩(저장)</strong>하는 과정에서 수집
         </li>
         <li>
           이용자가 <strong>피드백을 제출</strong>하는 과정에서 수집
@@ -116,18 +140,11 @@ export default function PrivacyPage() {
       <ul>
         <li>새로운 공지사항 푸시 알림 발송</li>
         <li>이용자가 선택한 카테고리 기반 맞춤형 알림 제공</li>
-        <li>알림 구독 설정 관리</li>
+        <li>알림 구독 설정 관리 및 중복 발송 방지</li>
       </ul>
 
       <p>
-        <strong>(2) 공지 스크랩 기능 제공</strong>
-      </p>
-      <ul>
-        <li>이용자가 저장한 공지 목록 보관 및 제공</li>
-      </ul>
-
-      <p>
-        <strong>(3) 서비스 품질 개선</strong>
+        <strong>(2) 서비스 품질 개선</strong>
       </p>
       <ul>
         <li>이용자 피드백을 통한 앱 기능 개선 및 오류 수정</li>
@@ -137,44 +154,52 @@ export default function PrivacyPage() {
       <h2>4. 개인정보 보유 및 이용 기간</h2>
 
       <p>
-        <strong>(1) Expo Push Token 및 알림 구독 정보</strong>
+        <strong>(1) Expo Push Token, 알림 구독 정보 및 발송 이력</strong>
       </p>
       <ul>
         <li>알림 발송 목적 달성 시까지 보유</li>
         <li>
           아래 사유 발생 시 지체 없이 삭제:
           <ul>
-            <li>이용자가 알림을 해제한 경우</li>
-            <li>토큰이 무효화되어 더 이상 사용 불가한 경우</li>
+            <li>
+              앱 삭제 등으로 토큰이 무효화되어 더 이상 사용 불가한 경우 (구독
+              정보 및 발송 이력도 함께 삭제)
+            </li>
+            <li>이용자가 삭제를 요청한 경우</li>
             <li>서비스 운영상 불필요해진 경우</li>
           </ul>
+        </li>
+        <li>
+          앱에서 알림 카테고리를 모두 해제하면 구독 정보는 즉시 삭제됩니다.
         </li>
       </ul>
 
       <p>
-        <strong>(2) 공지 스크랩 정보</strong>
-      </p>
-      <ul>
-        <li>이용자가 스크랩을 해제할 때까지 보유</li>
-        <li>이용자가 직접 삭제 시 즉시 파기</li>
-      </ul>
-
-      <p>
-        <strong>(3) 피드백 정보</strong>
+        <strong>(2) 피드백 정보</strong>
       </p>
       <ul>
         <li>
-          검토 완료 후 <strong>1년간</strong> 보관 후 자동 파기
+          검토 완료 후 <strong>1년간</strong> 보관 후 파기
         </li>
         <li>서비스 개선 참고 목적으로만 사용</li>
       </ul>
 
       <p>
-        <strong>(4) 접속 로그 및 오류 기록</strong>
+        <strong>(3) 접속 로그 및 오류 기록</strong>
       </p>
       <ul>
         <li>
-          보안 및 장애 대응 목적으로 <strong>3개월</strong> 보관 후 자동 파기
+          보안 및 장애 대응 목적으로 <strong>3개월</strong> 보관 후 파기
+        </li>
+      </ul>
+
+      <p>
+        <strong>(4) 백업 데이터</strong>
+      </p>
+      <ul>
+        <li>
+          장애 복구 목적으로 생성한 백업은 <strong>최대 30일</strong> 보관 후
+          자동 삭제
         </li>
       </ul>
 
@@ -213,24 +238,24 @@ export default function PrivacyPage() {
           </thead>
           <tbody>
             <tr>
-              <td>Amazon Web Services (AWS)</td>
-              <td>서버 호스팅 및 데이터 보관</td>
+              <td>Oracle (Oracle Cloud Infrastructure)</td>
+              <td>서버 호스팅, 데이터 보관 및 백업</td>
               <td>위탁 계약 종료 시까지</td>
             </tr>
             <tr>
-              <td>Expo (미국)</td>
+              <td>Expo (650 Industries, Inc., 미국)</td>
               <td>푸시 알림 발송 중계</td>
               <td>알림 발송 완료 시까지</td>
             </tr>
             <tr>
               <td>Google LLC (미국)</td>
-              <td>Firebase 푸시 토큰 관리</td>
-              <td>토큰 무효화 시까지</td>
+              <td>안드로이드 푸시 알림 전달 (Firebase Cloud Messaging)</td>
+              <td>알림 전달 완료 시까지</td>
             </tr>
             <tr>
-              <td>Google LLC (미국)</td>
-              <td>AI 요약 생성 (Gemini API)</td>
-              <td>요청 처리 완료 시까지</td>
+              <td>Apple Inc. (미국)</td>
+              <td>iOS 푸시 알림 전달 (Apple Push Notification service)</td>
+              <td>알림 전달 완료 시까지</td>
             </tr>
           </tbody>
         </table>
@@ -243,15 +268,12 @@ export default function PrivacyPage() {
       <h2>7. 개인정보의 국외 이전</h2>
       <h3>7-1. 국내 보관 정보</h3>
       <p>
-        서비스의 주요 데이터는 <strong>AWS 서울 리전</strong>에서
-        보관·처리됩니다.
+        서비스의 주요 데이터와 백업은{" "}
+        <strong>Oracle Cloud 춘천 리전(대한민국)</strong>에서 보관·처리됩니다.
       </p>
 
       <h3>7-2. 국외 이전 정보</h3>
-      <p>
-        푸시 알림 발송 및 AI 기능 제공을 위해 다음 정보가 국외로 이전될 수
-        있습니다:
-      </p>
+      <p>푸시 알림 발송을 위해 다음 정보가 국외로 이전될 수 있습니다:</p>
       <div className="overflow-x-auto">
         <table>
           <thead>
@@ -269,32 +291,25 @@ export default function PrivacyPage() {
               <td>Expo Push Token</td>
               <td>미국</td>
               <td>푸시 알림 발송</td>
-              <td>알림 설정 시</td>
-              <td>알림 해제 시까지</td>
-              <td>Expo, Inc.</td>
-            </tr>
-            <tr>
-              <td>Firebase Token</td>
-              <td>미국</td>
-              <td>푸시 토큰 관리</td>
-              <td>앱 설치 시</td>
+              <td>알림 허용 시 및 알림 발송 시</td>
               <td>토큰 무효화 시까지</td>
-              <td>Google LLC</td>
+              <td>650 Industries, Inc. (Expo)</td>
             </tr>
             <tr>
-              <td>공지 내용 (요약 시)</td>
+              <td>기기 푸시 토큰, 알림 내용 (공지 제목·링크)</td>
               <td>미국</td>
-              <td>AI 요약 생성</td>
-              <td>요약 요청 시</td>
-              <td>처리 즉시 파기</td>
-              <td>Google LLC</td>
+              <td>푸시 알림 전달</td>
+              <td>알림 발송 시</td>
+              <td>알림 전달 완료 시까지</td>
+              <td>Google LLC (안드로이드), Apple Inc. (iOS)</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
-        ※ 상기 국외 이전은 서비스 제공을 위한 필수적 처리이며, 개인 식별 정보는
-        포함되지 않습니다.
+        ※ 이전 방법: 알림 발송 시 네트워크를 통해 암호화 전송합니다. 상기 국외
+        이전은 서비스 제공을 위한 필수적 처리이며, 이름·연락처 등 개인 식별
+        정보는 포함되지 않습니다.
       </p>
 
       <h2>8. 이용자의 권리와 행사 방법</h2>
@@ -306,10 +321,11 @@ export default function PrivacyPage() {
       <ul>
         <li>
           <strong>알림 구독 해제</strong>: 앱 &gt; 더보기 &gt; 알림 설정에서
-          카테고리 선택 해제
+          카테고리 선택 해제 후 「완료」
         </li>
         <li>
-          <strong>스크랩 삭제</strong>: 북마크 화면에서 개별 공지 삭제
+          <strong>북마크 삭제</strong>: 북마크 화면에서 개별 공지 삭제 (기기에만
+          저장)
         </li>
         <li>
           <strong>푸시 알림 차단</strong>: 기기 설정에서 알림 권한 거부
@@ -325,12 +341,14 @@ export default function PrivacyPage() {
       </p>
       <ul>
         <li>개인정보 열람, 정정, 삭제, 처리정지 요청 가능</li>
+        <li>푸시 토큰 및 알림 관련 정보의 삭제 요청 가능</li>
         <li>요청 방법: 아래 연락처로 이메일 문의</li>
         <li>처리 기간: 관련 법령에 따라 지체 없이 처리 (10일 이내)</li>
       </ul>
       <p>
         ※ 서비스는 회원가입이 없으므로, 이용자 식별이 필요한 요청은 최소한의
-        확인 절차가 있을 수 있습니다.
+        확인 절차가 있을 수 있습니다. 피드백은 기기와 연결되지 않으므로 제출
+        일시·내용으로 확인합니다.
       </p>
 
       <h2>9. 개인정보 파기 절차 및 방법</h2>
@@ -351,13 +369,11 @@ export default function PrivacyPage() {
       <h3>9-3. 자동 파기</h3>
       <ul>
         <li>
-          <strong>유효하지 않은 푸시 토큰</strong>: 알림 발송 실패 시 자동 삭제
+          <strong>유효하지 않은 푸시 토큰</strong>: 알림 발송 실패 시 구독 정보
+          및 발송 이력과 함께 자동 삭제
         </li>
         <li>
-          <strong>오래된 피드백</strong>: 검토 완료 후 1년 경과 시 자동 파기
-        </li>
-        <li>
-          <strong>접속 로그</strong>: 3개월 경과 시 자동 파기
+          <strong>백업 데이터</strong>: 30일 경과 시 자동 삭제
         </li>
       </ul>
 
@@ -368,10 +384,12 @@ export default function PrivacyPage() {
           <strong>전송 구간 암호화</strong>: HTTPS/TLS 적용으로 모든 통신 암호화
         </li>
         <li>
-          <strong>데이터베이스 암호화</strong>: 민감 정보 암호화 저장
+          <strong>최소 수집</strong>: 이름·연락처 등 식별 정보와 민감정보를
+          수집하지 않음
         </li>
         <li>
-          <strong>접근 통제</strong>: 개인정보 처리 시스템 접근 권한 최소화
+          <strong>접근 통제</strong>: 관리 기능은 별도 인증키로 접근을 제한하고,
+          개인정보 처리 시스템 접근 권한 최소화
         </li>
         <li>
           <strong>보안 업데이트</strong>: 정기적인 보안 패치 및 취약점 점검
@@ -392,7 +410,8 @@ export default function PrivacyPage() {
       <h3>10-3. 물리적 조치</h3>
       <ul>
         <li>
-          <strong>서버 보안</strong>: AWS 등 보안이 검증된 클라우드 서비스 이용
+          <strong>서버 보안</strong>: Oracle Cloud 등 보안이 검증된 클라우드
+          서비스 이용
         </li>
       </ul>
 
@@ -402,8 +421,8 @@ export default function PrivacyPage() {
         사용하지 않습니다.
       </p>
       <p>
-        다만, 서비스 운영을 위해 필요한 최소한의 기술 정보 (OS 종류, 앱 버전
-        등)는 자동 수집될 수 있습니다.
+        다만, 서버 접속 과정에서 IP 주소 등 접속 로그가 자동으로 생성될 수
+        있습니다.
       </p>
 
       <h2>12. 개인정보 보호책임자 및 문의처</h2>
@@ -465,13 +484,16 @@ export default function PrivacyPage() {
       <h2>14. 고지의 의무</h2>
       <ul>
         <li>
-          <strong>현재 버전</strong>: v1.7.0
+          <strong>현재 버전</strong>: v1.11.0
         </li>
         <li>
-          <strong>공고일자</strong>: 2026년 2월 1일
+          <strong>공고일자</strong>: 2026년 11월 15일
         </li>
         <li>
-          <strong>시행일자</strong>: 2026년 3월 1일
+          <strong>시행일자</strong>: 2026년 11월 22일
+        </li>
+        <li>
+          <strong>이전 버전</strong>: v1.7.0 (2026년 3월 1일 시행)
         </li>
       </ul>
 
@@ -479,7 +501,7 @@ export default function PrivacyPage() {
 
       <h3>부칙 제1조 (시행일)</h3>
       <p>
-        본 방침은 <strong>2026년 3월 1일</strong>부터 시행됩니다.
+        본 방침은 <strong>2026년 11월 22일</strong>부터 시행됩니다.
       </p>
     </article>
   );
